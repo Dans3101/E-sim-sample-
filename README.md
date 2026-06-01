@@ -531,26 +531,33 @@ For detailed contribution guidelines, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 A huge thank you to all **149+ amazing people** who have contributed to eSim! 🎉
 
-<p align="center">
-  <a href="https://github.com/Eyantra698Sumanto">
-    <img src="https://github.com/Eyantra698Sumanto.png" width="120" height="120" style="border-radius:10%;" alt="Sumanto Kar"/><br/>
-    <b>🥇 Sumanto Kar</b>
-  </a><br/>
-  <sub>Lead Maintainer · 320 commits</sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/rahulp13" style="display:inline-block; margin: 0 20px;">
-    <img src="https://github.com/rahulp13.png" width="80" height="80" style="border-radius:10%;" alt="Rahul Paknikar"/><br/>
-    <b>🥈 Rahul Paknikar</b><br/>
-    <sub>265 commits</sub>
-  </a>
-  <a href="https://github.com/fahim-oscad" style="display:inline-block; margin: 0 20px;">
-    <img src="https://github.com/fahim-oscad.png" width="80" height="80" style="border-radius:10%;" alt="Fahim Khan"/><br/>
-    <b>🥉 Fahim Khan</b><br/>
-    <sub>244 commits</sub>
-  </a>
-</p>
+<table align="center" style="border:none;">
+  <tr>
+    <td align="center" colspan="2" style="border:none;">
+      <a href="https://github.com/Eyantra698Sumanto" style="text-decoration:none;">
+        <img src="https://github.com/Eyantra698Sumanto.png" width="120" height="120" style="border-radius:10%;" alt="Sumanto Kar"/><br/>
+        <b>🥇 Sumanto Kar</b>
+      </a><br/>
+      <sub>Lead Maintainer · 320 commits</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="250" style="border:none;">
+      <a href="https://github.com/rahulp13" style="text-decoration:none;">
+        <img src="https://github.com/rahulp13.png" width="80" height="80" style="border-radius:10%;" alt="Rahul Paknikar"/><br/>
+        <b>🥈 Rahul Paknikar</b>
+      </a><br/>
+      <sub>265 commits</sub>
+    </td>
+    <td align="center" width="250" style="border:none;">
+      <a href="https://github.com/fahim-oscad" style="text-decoration:none;">
+        <img src="https://github.com/fahim-oscad.png" width="80" height="80" style="border-radius:10%;" alt="Fahim Khan"/><br/>
+        <b>🥉 Fahim Khan</b>
+      </a><br/>
+      <sub>244 commits</sub>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/fossee/esim/graphs/contributors">
