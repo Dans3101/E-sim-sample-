@@ -17,13 +17,13 @@
 </p>
 
 <p align="center">
-  <a href="https://esim.readthedocs.io/en/latest/?badge=latest"><img src="https://img.shields.io/readthedocs/esim?style=flat-square&logo=readthedocs&logoColor=white&label=docs" alt="Docs"/></a>
-  <a href="https://github.com/fossee/esim/network"><img src="https://img.shields.io/github/forks/fossee/esim?style=flat-square&logo=git&logoColor=white" alt="Forks"/></a>
-  <a href="https://github.com/fossee/esim/stargazers"><img src="https://img.shields.io/github/stars/fossee/esim?style=flat-square&logo=github&color=yellow" alt="Stars"/></a>
-  <a href="https://github.com/fossee/esim/issues"><img src="https://img.shields.io/github/issues/fossee/esim?style=flat-square&logo=github" alt="Issues"/></a>
-  <a href="https://github.com/fossee/esim"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"/></a>
-  <a href="https://github.com/fossee/esim/graphs/contributors"><img src="https://img.shields.io/github/contributors/fossee/esim?style=flat-square&color=orange" alt="Contributors"/></a>
-  <a href="https://www.python.org/dev/peps/pep-0008/"><img src="https://img.shields.io/badge/code%20style-PEP8-orange?style=flat-square" alt="PEP8"/></a>
+  <a href="https://esim.readthedocs.io/en/latest/?badge=latest"><img src="https://img.shields.io/readthedocs/esim?style=for-the-badge&logo=readthedocs&logoColor=white&label=docs&color=20739a" alt="Docs"/></a>
+  <a href="https://github.com/fossee/esim/network"><img src="https://img.shields.io/github/forks/fossee/esim?style=for-the-badge&logo=git&logoColor=white&color=0984e3" alt="Forks"/></a>
+  <a href="https://github.com/fossee/esim/stargazers"><img src="https://img.shields.io/github/stars/fossee/esim?style=for-the-badge&logo=github&logoColor=white&color=fdcb6e" alt="Stars"/></a>
+  <a href="https://github.com/fossee/esim/issues"><img src="https://img.shields.io/github/issues/fossee/esim?style=for-the-badge&logo=github&logoColor=white&color=ea4aaa" alt="Issues"/></a>
+  <a href="https://github.com/fossee/esim"><img src="https://img.shields.io/badge/PRs-welcome-00b894?style=for-the-badge&logo=github&logoColor=white" alt="PRs Welcome"/></a>
+  <a href="https://github.com/fossee/esim/graphs/contributors"><img src="https://img.shields.io/github/contributors/fossee/esim?style=for-the-badge&logo=github&logoColor=white&color=e17055" alt="Contributors"/></a>
+  <a href="https://github.com/psf/black"><img src="https://img.shields.io/badge/code%20style-pep8-000000?style=for-the-badge&logo=python&logoColor=white" alt="Code Style"/></a>
 </p>
 
 <p align="center">

@@ -4,9 +4,11 @@ Thank you for your interest in contributing to **eSim**! 🎉
 Every contribution — whether it's a bug fix, new feature, documentation improvement, or example circuit — helps make eSim better for everyone.
 
 <p align="center">
-  <a href="https://github.com/fossee/esim/issues"><img src="https://img.shields.io/github/issues/fossee/esim?style=flat-square&label=open%20issues" alt="Open Issues"/></a>
-  <a href="https://github.com/fossee/esim/pulls"><img src="https://img.shields.io/github/issues-pr/fossee/esim?style=flat-square&label=open%20PRs" alt="Open PRs"/></a>
-  <a href="https://github.com/fossee/esim/graphs/contributors"><img src="https://img.shields.io/github/contributors/fossee/esim?style=flat-square&color=orange" alt="Contributors"/></a>
+  <a href="https://github.com/fossee/esim/issues"><img src="https://img.shields.io/github/issues/fossee/esim?style=for-the-badge&color=ea4aaa&logo=github&logoColor=white" alt="Open Issues"/></a>
+  <a href="https://github.com/fossee/esim/pulls"><img src="https://img.shields.io/github/issues-pr/fossee/esim?style=for-the-badge&color=00b894&logo=github&logoColor=white" alt="Open PRs"/></a>
+  <a href="https://github.com/fossee/esim/labels/good%20first%20issue"><img src="https://img.shields.io/github/issues/fossee/esim/good%20first%20issue?style=for-the-badge&color=7057ff&logo=github&logoColor=white&label=good%20first%20issues" alt="Good First Issues"/></a>
+  <a href="https://github.com/fossee/esim/graphs/contributors"><img src="https://img.shields.io/github/contributors/fossee/esim?style=for-the-badge&color=fdcb6e&logo=github&logoColor=white" alt="Contributors"/></a>
+  <a href="https://github.com/psf/black"><img src="https://img.shields.io/badge/code%20style-pep8-000000?style=for-the-badge&logo=python&logoColor=white" alt="Code Style"/></a>
 </p>
 
 ---
