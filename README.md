@@ -38,7 +38,7 @@
 
 ---
 
-## 📖 About
+## About
 
 **eSim** is a free and open-source EDA (Electronic Design Automation) tool for circuit design, simulation, analysis, and PCB design. It is an integrated tool built using open-source software such as **KiCad**, **Ngspice**, **GHDL**, and **Makerchip**, providing a seamless workflow from schematic capture to simulation results.
 
@@ -48,130 +48,161 @@ eSim is designed for electronics engineers, students, educators, and hobbyists w
 
 ---
 
-## ✨ Features
+## Features
 
 | Category | Feature | Description |
 |:---------|:--------|:------------|
-| 🎨 **Design** | Schematic Capture | Draw circuit schematics using KiCad's schematic editor with eSim's custom symbol libraries |
-| 🔄 **Conversion** | KiCad to Ngspice | Convert KiCad schematics to Ngspice-compatible netlists for simulation |
-| ⚡ **Simulation** | Ngspice Engine | Run DC, AC, Transient, and other SPICE analyses with real-time interactive plots |
-| 📊 **Analysis** | Waveform Plotting | Visualize simulation results with matplotlib-based Python plots and Ngspice native plots |
-| 🔧 **Model Editor** | Device Models | Create and edit SPICE device models (Diodes, BJTs, MOSFETs, JFETs, IGBTs, etc.) |
-| 🧩 **Subcircuits** | Subcircuit Builder | Build, manage, and upload reusable subcircuit blocks |
-| 🖥️ **Mixed-Signal** | NGHDL Integration | Interface VHDL digital models (via GHDL) with analog Ngspice simulations |
-| 🌐 **Verilog** | Makerchip + NgVeri | Use Makerchip IDE for Verilog/TL-Verilog design and convert to Ngspice models |
-| 🏭 **PCB** | Layout Design | Design PCB layouts using KiCad's PCB editor with eSim's footprint libraries |
-| 🔁 **Converters** | Schematic Import | Convert PSpice and LTSpice schematics/libraries to KiCad-compatible formats |
-| 📐 **Modelica** | Ngspice-to-Modelica | Convert Ngspice netlists to Modelica models for OpenModelica simulation |
-| 🏗️ **SKY130 PDK** | SkyWater 130nm | Support for SkyWater SKY130 open-source Process Design Kit |
-| 🔬 **IHP PDK** | IHP OpenPDK | Integration with IHP SG13G2 open-source PDK for SiGe BiCMOS |
+| • **Design** | Schematic Capture | Draw circuit schematics using KiCad's schematic editor with eSim's custom symbol libraries |
+| • **Conversion** | KiCad to Ngspice | Convert KiCad schematics to Ngspice-compatible netlists for simulation |
+| • **Simulation** | Ngspice Engine | Run DC, AC, Transient, and other SPICE analyses with real-time interactive plots |
+| • **Analysis** | Waveform Plotting | Visualize simulation results with matplotlib-based Python plots and Ngspice native plots |
+| • **Model Editor** | Device Models | Create and edit SPICE device models (Diodes, BJTs, MOSFETs, JFETs, IGBTs, etc.) |
+| • **Subcircuits** | Subcircuit Builder | Build, manage, and upload reusable subcircuit blocks |
+| • **Mixed-Signal** | NGHDL Integration | Interface VHDL digital models (via GHDL) with analog Ngspice simulations |
+| • **Verilog** | Makerchip + NgVeri | Use Makerchip IDE for Verilog/TL-Verilog design and convert to Ngspice models |
+| • **PCB** | Layout Design | Design PCB layouts using KiCad's PCB editor with eSim's footprint libraries |
+| • **Converters** | Schematic Import | Convert PSpice and LTSpice schematics/libraries to KiCad-compatible formats |
+| • **Modelica** | Ngspice-to-Modelica | Convert Ngspice netlists to Modelica models for OpenModelica simulation |
+| • **SKY130 PDK** | SkyWater 130nm | Support for SkyWater SKY130 open-source Process Design Kit |
+| • **IHP PDK** | IHP OpenPDK | Integration with IHP SG13G2 open-source PDK for SiGe BiCMOS |
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ### High-Level System Architecture
 
 ```mermaid
 graph TB
-    subgraph USER["👤 User Interface Layer"]
-        APP["Application.py<br/><i>Main Window (PyQt6)</i>"]
-        PE["ProjectExplorer<br/><i>File Browser</i>"]
-        DA["DockArea<br/><i>Tabbed Workspace</i>"]
-        TE["TimeExplorer<br/><i>Snapshot Manager</i>"]
-        CON["Console<br/><i>Log Output</i>"]
+    %% Styling
+    classDef ui fill:#2A3F54,stroke:#1ABB9C,stroke-width:2px,color:#fff
+    classDef core fill:#3E536C,stroke:#3498DB,stroke-width:2px,color:#fff
+    classDef engine fill:#1F2D3D,stroke:#E74C3C,stroke-width:2px,color:#fff
+    classDef data fill:#E9F0F5,stroke:#95A5A6,stroke-width:1px,color:#333
+    
+    subgraph UI ["User Interface (PyQt6)"]
+        A[Application Main Window]:::ui
+        PE[Project Explorer]:::ui
+        DA[Dock Area Workspace]:::ui
+        TE[Time Explorer]:::ui
+        CON[Console Widget]:::ui
+        
+        A --> PE & DA & TE & CON
     end
 
-    subgraph CORE["⚙️ Core Engine Layer"]
-        KNG["KiCad-to-Ngspice<br/>Converter"]
-        SIM["Ngspice Simulation<br/>Engine"]
-        PLT["Plot Window<br/><i>matplotlib</i>"]
-        ME["Model Editor"]
-        SC["Subcircuit<br/>Manager"]
+    subgraph CORE ["Core Python Modules"]
+        K2N[KiCad-to-Ngspice]:::core
+        SIM[Ngspice Simulator]:::core
+        PLT[Matplotlib Plotter]:::core
+        ME[Model Editor]:::core
+        SC[Subcircuit Builder]:::core
+        
+        DA --> K2N & SIM & ME & SC
     end
 
-    subgraph INTEGRATION["🔌 Integration Layer"]
-        NGHDL["NGHDL<br/><i>GHDL Interface</i>"]
-        MKR["Makerchip/NgVeri<br/><i>Verilog Models</i>"]
-        MOD["Modelica Converter<br/><i>OpenModelica</i>"]
-        CONV["Schematic Converters<br/><i>PSpice / LTSpice</i>"]
+    subgraph INTEGRATION ["Mixed-Signal & External APIs"]
+        NGHDL[NGHDL Interface]:::core
+        MKR[Makerchip/NgVeri]:::core
+        MOD[Modelica Converter]:::core
+        CONV[PSpice/LTSpice Converter]:::core
+        
+        DA --> NGHDL & MKR & MOD & CONV
     end
 
-    subgraph EXTERNAL["📦 External Tools"]
-        KICAD["KiCad<br/><i>Schematic + PCB</i>"]
-        NGSPICE["Ngspice<br/><i>SPICE Simulator</i>"]
-        GHDL["GHDL<br/><i>VHDL Simulator</i>"]
-        VERILATOR["Verilator<br/><i>Verilog Simulator</i>"]
-        OMEDIT["OpenModelica<br/><i>Modelica IDE</i>"]
+    subgraph ENGINES ["Simulation & EDA Engines"]
+        KICAD[KiCad Eeschema]:::engine
+        PCB[KiCad Pcbnew]:::engine
+        NGSPICE[Ngspice Backend]:::engine
+        GHDL[GHDL Simulator]:::engine
+        VER[Verilator]:::engine
+        OM[OpenModelica]:::engine
     end
 
-    APP --> PE
-    APP --> DA
-    APP --> TE
-    APP --> CON
-
-    DA --> KNG
-    DA --> SIM
-    DA --> ME
-    DA --> SC
-    DA --> NGHDL
-    DA --> MKR
-    DA --> MOD
-    DA --> CONV
-
-    KNG --> KICAD
-    SIM --> NGSPICE
-    SIM --> PLT
-    NGHDL --> GHDL
-    MKR --> VERILATOR
-    MOD --> OMEDIT
-
-    style USER fill:#1a1a2e,stroke:#e94560,color:#fff
-    style CORE fill:#16213e,stroke:#0f3460,color:#fff
-    style INTEGRATION fill:#0f3460,stroke:#533483,color:#fff
-    style EXTERNAL fill:#533483,stroke:#e94560,color:#fff
+    %% Data Flow
+    XML[(Netlist / XML)]:::data
+    RAW[(Raw Data / txt)]:::data
+    VHDL[(VHDL Files)]:::data
+    
+    K2N -- Generates --> XML
+    XML -- Consumed by --> NGSPICE
+    SIM -- Triggers --> NGSPICE
+    NGSPICE -- Outputs --> RAW
+    RAW -- Parsed by --> PLT
+    
+    NGHDL -- Compiles --> VHDL
+    VHDL -- Simulated by --> GHDL
+    GHDL -- Co-simulates --> NGSPICE
+    
+    MKR -- Verilog/TL-V --> VER
+    
+    KICAD -- Schematic --> K2N
+    KICAD -- Netlist --> PCB
 ```
 
 ### Simulation Workflow
 
 ```mermaid
-flowchart LR
-    A["📝 Create/Open<br/>Project"] --> B["🎨 Draw<br/>Schematic<br/><i>KiCad</i>"]
-    B --> C["🔄 Convert<br/>KiCad → Ngspice"]
-    C --> D["⚙️ Configure<br/>Analysis &<br/>Parameters"]
-    D --> E["▶️ Run<br/>Simulation<br/><i>Ngspice</i>"]
-    E --> F["📊 Plot &<br/>Analyze<br/>Results"]
-
-    style A fill:#6c5ce7,stroke:#a29bfe,color:#fff
-    style B fill:#00b894,stroke:#55efc4,color:#fff
-    style C fill:#fdcb6e,stroke:#f9ca24,color:#333
-    style D fill:#e17055,stroke:#fab1a0,color:#fff
-    style E fill:#0984e3,stroke:#74b9ff,color:#fff
-    style F fill:#d63031,stroke:#ff7675,color:#fff
+flowchart TD
+    %% Styling
+    classDef startend fill:#2ECC71,stroke:#27AE60,stroke-width:2px,color:#fff
+    classDef process fill:#3498DB,stroke:#2980B9,stroke-width:2px,color:#fff
+    classDef decision fill:#F1C40F,stroke:#F39C12,stroke-width:2px,color:#333
+    classDef io fill:#9B59B6,stroke:#8E44AD,stroke-width:2px,color:#fff
+    
+    START([Start eSim Project]):::startend --> CREATE{New or Existing?}:::decision
+    CREATE -- New --> PROJ[Create Project Structure]:::process
+    CREATE -- Existing --> OPEN[Open Project Workspace]:::process
+    
+    PROJ --> SCHEM[Draw Schematic in KiCad]:::process
+    OPEN --> SCHEM
+    
+    SCHEM --> CHECK{Mixed Signal?}:::decision
+    CHECK -- Yes --> VHDL[Write VHDL/Verilog Models]:::process
+    VHDL --> GHDL[Compile via NGHDL/NgVeri]:::process
+    GHDL --> SYM[Generate KiCad Symbol]:::process
+    SYM --> SCHEM
+    
+    CHECK -- No --> K2N[Run KiCad-to-Ngspice]:::process
+    K2N --> PARSE[Parse XML Netlist]:::process
+    PARSE --> SRC[Configure Sources & Analysis]:::process
+    SRC --> DEV[Configure Device Models]:::process
+    
+    DEV --> SPICE[Generate .cir SPICE Netlist]:::io
+    SPICE --> NGSPICE[Execute Ngspice Simulation]:::process
+    
+    NGSPICE --> OUT{Simulation Success?}:::decision
+    OUT -- No --> ERR[View Error Log & Debug]:::process
+    ERR --> SCHEM
+    
+    OUT -- Yes --> RAW[Generate RAW Output Data]:::io
+    RAW --> PLOT[Extract Data for Plotting]:::process
+    PLOT --> MAT[Render matplotlib Waveforms]:::process
+    
+    MAT --> END([Analyze Results]):::startend
 ```
 
 ### Mixed-Signal Simulation Flow (NGHDL)
 
 ```mermaid
-flowchart TB
-    V["📄 Write VHDL Code"] --> U["⬆️ Upload via NGHDL"]
-    U --> G["🔧 GHDL Compiles<br/>VHDL to Shared Lib"]
-    G --> CM["📦 Create Ngspice<br/>Code Model"]
-    CM --> KS["🎨 Create KiCad<br/>Symbol"]
-    KS --> SC["📝 Use in<br/>Schematic"]
-    SC --> SIM["⚡ Mixed-Signal<br/>Simulation"]
-
-    style V fill:#a29bfe,stroke:#6c5ce7,color:#fff
-    style U fill:#74b9ff,stroke:#0984e3,color:#fff
-    style G fill:#55efc4,stroke:#00b894,color:#fff
-    style CM fill:#ffeaa7,stroke:#fdcb6e,color:#333
-    style KS fill:#fab1a0,stroke:#e17055,color:#fff
-    style SIM fill:#fd79a8,stroke:#e84393,color:#fff
+flowchart TD
+    %% Styling
+    classDef input fill:#34495E,stroke:#2C3E50,stroke-width:2px,color:#fff
+    classDef process fill:#16A085,stroke:#1ABC9C,stroke-width:2px,color:#fff
+    classDef output fill:#8E44AD,stroke:#9B59B6,stroke-width:2px,color:#fff
+    
+    VHDL([Write VHDL/Verilog Code]):::input --> UPLOAD[Upload via NGHDL/NgVeri UI]:::process
+    UPLOAD --> COMPILE[GHDL/Verilator Compiles Code to Shared Lib]:::process
+    COMPILE --> MODEL[Create Ngspice Code Model .cm]:::process
+    MODEL --> KICAD[Generate KiCad Component Symbol]:::output
+    
+    KICAD --> SCHEM([Place Symbol in Schematic]):::input
+    SCHEM --> BRIDGE[ADC/DAC Bridge Insertion]:::process
+    BRIDGE --> SIM[Execute Mixed-Signal Co-Simulation]:::output
 ```
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ### Root Directory
 
@@ -203,7 +234,7 @@ flowchart TB
 
 ```
 src/
-├── frontEnd/               # 🖥️ GUI & Main Application
+├── frontEnd/               # GUI & Main Application
 │   ├── Application.py      # Main window, toolbar setup, menu actions (960 lines)
 │   ├── DockArea.py          # Tabbed dock workspace for editors/simulators (24K)
 │   ├── ProjectExplorer.py   # File tree browser for project navigation (20K)
@@ -211,7 +242,7 @@ src/
 │   ├── TerminalUi.py        # Embedded terminal widget (5K)
 │   └── Workspace.py         # Workspace selection dialog (6K)
 │
-├── kicadtoNgspice/          # 🔄 KiCad-to-Ngspice Conversion Engine
+├── kicadtoNgspice/          # KiCad-to-Ngspice Conversion Engine
 │   ├── KicadtoNgspice.py    # Main conversion controller & UI (41K)
 │   ├── Convert.py           # Netlist parsing and SPICE generation (40K)
 │   ├── Analysis.py          # Analysis type configuration (DC, AC, Transient) (32K)
@@ -223,23 +254,23 @@ src/
 │   ├── Model.py              # Model file handling (6K)
 │   └── TrackWidget.py        # UI tracking widget (1K)
 │
-├── ngspiceSimulation/       # ⚡ Simulation Engine & Plotting
+├── ngspiceSimulation/       # Simulation Engine & Plotting
 │   ├── NgspiceWidget.py     # Ngspice process management & execution (16K)
 │   ├── plot_window.py       # matplotlib-based waveform plotter (66K)
 │   ├── plotting_widgets.py  # Custom plot controls and widgets (8K)
 │   └── data_extraction.py   # Simulation data file parser (11K)
 │
-├── modelEditor/             # 🔧 SPICE Model Editor
+├── modelEditor/             # SPICE Model Editor
 │   └── ModelEditor.py       # GUI for creating/editing device models (33K)
 │
-├── subcircuit/              # 🧩 Subcircuit Management
+├── subcircuit/              # Subcircuit Management
 │   ├── Subcircuit.py        # Subcircuit manager main window (3K)
 │   ├── newSub.py            # Create new subcircuit (3K)
 │   ├── openSub.py           # Open existing subcircuit (1K)
 │   ├── uploadSub.py         # Upload subcircuit to library (4K)
 │   └── convertSub.py        # Subcircuit format conversion (2K)
 │
-├── maker/                   # 🌐 Makerchip & NgVeri Integration
+├── maker/                   # Makerchip & NgVeri Integration
 │   ├── Maker.py             # Makerchip IDE integration (23K)
 │   ├── NgVeri.py            # Verilog-to-Ngspice model generator (17K)
 │   ├── ModelGeneration.py   # Auto model generation pipeline (48K)
@@ -247,7 +278,7 @@ src/
 │   ├── makerchip.py         # Makerchip cloud IDE connector (3K)
 │   └── Appconfig.py         # Maker-specific configuration (2K)
 │
-├── converter/               # 🔁 Schematic Format Converters
+├── converter/               # Schematic Format Converters
 │   ├── pspiceToKicad.py     # PSpice schematic importer (5K)
 │   ├── ltspiceToKicad.py    # LTSpice schematic importer (6K)
 │   ├── libConverter.py      # Library format converter (3K)
@@ -382,7 +413,7 @@ esim
 # Or double-click the eSim desktop icon
 ```
 
-### 🪟 Windows
+### Windows
 
 1. Download the eSim installer from [esim.fossee.in/downloads](https://esim.fossee.in/downloads)
 2. Disable antivirus temporarily (if required)
@@ -478,7 +509,7 @@ eSim ships with **42 ready-to-simulate example projects** in the `Examples/` dir
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions from the community! Whether it's bug fixes, new features, documentation improvements, or example circuits — every contribution matters.
 
@@ -527,7 +558,7 @@ For detailed contribution guidelines, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
-## 👥 Contributors
+## Contributors
 
 A huge thank you to all **149+ amazing people** who have contributed to eSim! 🎉
 
