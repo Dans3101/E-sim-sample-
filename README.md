@@ -139,66 +139,7 @@ graph TB
     KICAD -- Netlist --> PCB
 ```
 
-### Simulation Workflow
-
-```mermaid
-flowchart TD
-    %% Styling
-    classDef startend fill:#2ECC71,stroke:#27AE60,stroke-width:2px,color:#fff
-    classDef process fill:#3498DB,stroke:#2980B9,stroke-width:2px,color:#fff
-    classDef decision fill:#F1C40F,stroke:#F39C12,stroke-width:2px,color:#333
-    classDef io fill:#9B59B6,stroke:#8E44AD,stroke-width:2px,color:#fff
-    
-    START([Start eSim Project]):::startend --> CREATE{New or Existing?}:::decision
-    CREATE -- New --> PROJ[Create Project Structure]:::process
-    CREATE -- Existing --> OPEN[Open Project Workspace]:::process
-    
-    PROJ --> SCHEM[Draw Schematic in KiCad]:::process
-    OPEN --> SCHEM
-    
-    SCHEM --> CHECK{Mixed Signal?}:::decision
-    CHECK -- Yes --> VHDL[Write VHDL/Verilog Models]:::process
-    VHDL --> GHDL[Compile via NGHDL/NgVeri]:::process
-    GHDL --> SYM[Generate KiCad Symbol]:::process
-    SYM --> SCHEM
-    
-    CHECK -- No --> K2N[Run KiCad-to-Ngspice]:::process
-    K2N --> PARSE[Parse XML Netlist]:::process
-    PARSE --> SRC[Configure Sources & Analysis]:::process
-    SRC --> DEV[Configure Device Models]:::process
-    
-    DEV --> SPICE[Generate .cir SPICE Netlist]:::io
-    SPICE --> NGSPICE[Execute Ngspice Simulation]:::process
-    
-    NGSPICE --> OUT{Simulation Success?}:::decision
-    OUT -- No --> ERR[View Error Log & Debug]:::process
-    ERR --> SCHEM
-    
-    OUT -- Yes --> RAW[Generate RAW Output Data]:::io
-    RAW --> PLOT[Extract Data for Plotting]:::process
-    PLOT --> MAT[Render matplotlib Waveforms]:::process
-    
-    MAT --> END([Analyze Results]):::startend
-```
-
-### Mixed-Signal Simulation Flow (NGHDL)
-
-```mermaid
-flowchart TD
-    %% Styling
-    classDef input fill:#34495E,stroke:#2C3E50,stroke-width:2px,color:#fff
-    classDef process fill:#16A085,stroke:#1ABC9C,stroke-width:2px,color:#fff
-    classDef output fill:#8E44AD,stroke:#9B59B6,stroke-width:2px,color:#fff
-    
-    VHDL([Write VHDL/Verilog Code]):::input --> UPLOAD[Upload via NGHDL/NgVeri UI]:::process
-    UPLOAD --> COMPILE[GHDL/Verilator Compiles Code to Shared Lib]:::process
-    COMPILE --> MODEL[Create Ngspice Code Model .cm]:::process
-    MODEL --> KICAD[Generate KiCad Component Symbol]:::output
-    
-    KICAD --> SCHEM([Place Symbol in Schematic]):::input
-    SCHEM --> BRIDGE[ADC/DAC Bridge Insertion]:::process
-    BRIDGE --> SIM[Execute Mixed-Signal Co-Simulation]:::output
-```
+*For detailed simulation workflows, sub-system operations, and system flowcharts, please refer to our [Architecture & Workflows Guide](ARCHITECTURE.md).*
 
 ---
 
