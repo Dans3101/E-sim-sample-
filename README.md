@@ -44,7 +44,11 @@
 
 eSim is designed for electronics engineers, students, educators, and hobbyists who want a powerful yet cost-free alternative to proprietary EDA tools. It supports analog, digital, and **mixed-signal simulations**, including microcontroller integration.
 
-> 📥 **Download**: [esim.fossee.in/downloads](https://esim.fossee.in/downloads) &nbsp;|&nbsp; 📄 **User Manual**: [eSim Manual v2.5 (PDF)](https://static.fossee.in/esim/manuals/eSim_Manual_2.5.pdf) &nbsp;|&nbsp; 📚 **Developer Docs**: [esim.readthedocs.io](https://esim.readthedocs.io/en/latest/)
+<p align="center">
+  <b>📥 Download:</b> <a href="https://esim.fossee.in/downloads">v2.5 Release</a> &nbsp;&nbsp;|&nbsp;&nbsp; 
+  <b>📄 Manual:</b> <a href="https://static.fossee.in/esim/manuals/eSim_Manual_2.5.pdf">PDF Guide</a> &nbsp;&nbsp;|&nbsp;&nbsp; 
+  <b>📚 Docs:</b> <a href="https://esim.readthedocs.io/en/latest/">ReadTheDocs</a>
+</p>
 
 ---
 
