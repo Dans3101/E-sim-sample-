@@ -527,27 +527,14 @@ For detailed contribution guidelines, see [CONTRIBUTION.md](CONTRIBUTION.md).
 
 ---
 
-## 👥 Top Contributors
+## 👥 Contributors
 
-A huge thank you to all the amazing people who have contributed to eSim! 🎉
+A huge thank you to all **149+ amazing people** who have contributed to eSim! 🎉
 
-| # | Contributor | Commits | GitHub Profile |
-|:-:|:------------|:-------:|:---------------|
-| 🥇 | **Sumanto Kar** | 280 | [![GitHub](https://img.shields.io/badge/-Eyantra698Sumanto-181717?style=flat-square&logo=github)](https://github.com/Eyantra698Sumanto) |
-| 🥈 | **Rahul Paknikar** | 262 | [![GitHub](https://img.shields.io/badge/-rahulp13-181717?style=flat-square&logo=github)](https://github.com/rahulp13) |
-| 🥉 | **Fahim Khan** | 244 | [![GitHub](https://img.shields.io/badge/-fahim--eSim-181717?style=flat-square&logo=github)](https://github.com/fahim-oscad) |
-| 4 | **Saurabh Bansod** | 46 | [![GitHub](https://img.shields.io/badge/-saurabhb17-181717?style=flat-square&logo=github)](https://github.com/saurabhb17) |
-| 5 | **Athul George** | 37 | [![GitHub](https://img.shields.io/badge/-athulappadan-181717?style=flat-square&logo=github)](https://github.com/athulappadan) |
-| 6 | **Nil Shah** | 36 | [![GitHub](https://img.shields.io/badge/-nilshah98-181717?style=flat-square&logo=github)](https://github.com/nilshah98) |
-| 7 | **Pranav P** | 34 | [![GitHub](https://img.shields.io/badge/-pranavsdreams-181717?style=flat-square&logo=github)](https://github.com/pranavsdreams) |
-| 8 | **Annesha Dey** | 33 | [![GitHub](https://img.shields.io/badge/-AD20047-181717?style=flat-square&logo=github)](https://github.com/AD20047) |
-| 9 | **Sunil Shetye** | 33 | [![GitHub](https://img.shields.io/badge/-sunilshetye-181717?style=flat-square&logo=github)](https://github.com/sunilshetye) |
-| 10 | **Anjali Jaiswal** | 32 | [![GitHub](https://img.shields.io/badge/-anjalijaiswal08-181717?style=flat-square&logo=github)](https://github.com/anjalijaiswal08) |
-| 11 | **Hariom Thakur** | 28 | [![GitHub](https://img.shields.io/badge/-hariom-181717?style=flat-square&logo=github)](https://github.com/hariom) |
-| 12 | **Shanthi Priya** | 24 | [![GitHub](https://img.shields.io/badge/-shanthipriya-181717?style=flat-square&logo=github)](https://github.com/shanthipriya) |
-| 13 | **Aditya Minocha** | 23 | [![GitHub](https://img.shields.io/badge/-adityaminocha-181717?style=flat-square&logo=github)](https://github.com/adityaminocha) |
-| 14 | **Ganderla Chaithanya** | 22 | [![GitHub](https://img.shields.io/badge/-GanderlaChaithanya-181717?style=flat-square&logo=github)](https://github.com/GanderlaChaithanya) |
-| 15 | **Anwesha** | 21 | [![GitHub](https://img.shields.io/badge/-Anwesha06-181717?style=flat-square&logo=github)](https://github.com/Anwesha06) |
+| 🥇 Core Maintainer | 🥈 Core Maintainer | 🥉 Core Maintainer |
+|:---:|:---:|:---:|
+| [![Sumanto Kar](https://github.com/Eyantra698Sumanto.png?size=80)](https://github.com/Eyantra698Sumanto) | [![Rahul Paknikar](https://github.com/rahulp13.png?size=80)](https://github.com/rahulp13) | [![Fahim Khan](https://github.com/fahim-oscad.png?size=80)](https://github.com/fahim-oscad) |
+| **Sumanto Kar** · 320 commits | **Rahul Paknikar** · 265 commits | **Fahim Khan** · 244 commits |
 
 <p align="center">
   <a href="https://github.com/fossee/esim/graphs/contributors">
@@ -555,7 +542,10 @@ A huge thank you to all the amazing people who have contributed to eSim! 🎉
   </a>
 </p>
 
-<p align="center"><em>149+ contributors and counting! <a href="https://github.com/fossee/esim/graphs/contributors">View all →</a></em></p>
+<p align="center">
+  📋 <strong><a href="CONTRIBUTORS.md">View the full Contributors page →</a></strong><br/>
+  <sub>Complete list with profiles, commit counts, and contribution tiers for all 149+ contributors</sub>
+</p>
 
 ---
 
