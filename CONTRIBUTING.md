@@ -27,34 +27,29 @@ A huge thank you to all **149+ amazing people** who have built eSim since 2015! 
 
 ### 🥇 Core Maintainers
 
-<table>
-  <tr>
-    <td align="center" width="200">
-      <a href="https://github.com/Eyantra698Sumanto">
-        <img src="https://github.com/Eyantra698Sumanto.png" width="80" height="80" style="border-radius:50%;" alt="Sumanto Kar"/><br/>
-        <b>Sumanto Kar</b>
-      </a><br/>
-      <sub>320 commits</sub><br/>
-      <a href="https://github.com/Eyantra698Sumanto"><img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github" alt="GitHub"/></a>
-    </td>
-    <td align="center" width="200">
-      <a href="https://github.com/rahulp13">
-        <img src="https://github.com/rahulp13.png" width="80" height="80" style="border-radius:50%;" alt="Rahul Paknikar"/><br/>
-        <b>Rahul Paknikar</b>
-      </a><br/>
-      <sub>265 commits</sub><br/>
-      <a href="https://github.com/rahulp13"><img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github" alt="GitHub"/></a>
-    </td>
-    <td align="center" width="200">
-      <a href="https://github.com/fahim-oscad">
-        <img src="https://github.com/fahim-oscad.png" width="80" height="80" style="border-radius:50%;" alt="Fahim Khan"/><br/>
-        <b>Fahim Khan</b>
-      </a><br/>
-      <sub>244 commits</sub><br/>
-      <a href="https://github.com/fahim-oscad"><img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github" alt="GitHub"/></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Eyantra698Sumanto">
+    <img src="https://github.com/Eyantra698Sumanto.png" width="120" height="120" style="border-radius:10%;" alt="Sumanto Kar"/><br/>
+    <b>🥇 Sumanto Kar</b>
+  </a><br/>
+  <sub>Lead Maintainer · 320 commits</sub><br/>
+  <a href="https://github.com/Eyantra698Sumanto"><img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github" alt="GitHub"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rahulp13" style="display:inline-block; margin: 0 20px;">
+    <img src="https://github.com/rahulp13.png" width="80" height="80" style="border-radius:10%;" alt="Rahul Paknikar"/><br/>
+    <b>🥈 Rahul Paknikar</b><br/>
+    <sub>265 commits</sub><br/>
+    <img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://github.com/fahim-oscad" style="display:inline-block; margin: 0 20px;">
+    <img src="https://github.com/fahim-oscad.png" width="80" height="80" style="border-radius:10%;" alt="Fahim Khan"/><br/>
+    <b>🥉 Fahim Khan</b><br/>
+    <sub>244 commits</sub><br/>
+    <img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github" alt="GitHub"/>
+  </a>
+</p>
 
 ### 🥈 Major Contributors (20+ commits)
 

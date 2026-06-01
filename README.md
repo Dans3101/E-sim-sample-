@@ -531,10 +531,26 @@ For detailed contribution guidelines, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 A huge thank you to all **149+ amazing people** who have contributed to eSim! 🎉
 
-| 🥇 Core Maintainer | 🥈 Core Maintainer | 🥉 Core Maintainer |
-|:---:|:---:|:---:|
-| [![Sumanto Kar](https://github.com/Eyantra698Sumanto.png?size=80)](https://github.com/Eyantra698Sumanto) | [![Rahul Paknikar](https://github.com/rahulp13.png?size=80)](https://github.com/rahulp13) | [![Fahim Khan](https://github.com/fahim-oscad.png?size=80)](https://github.com/fahim-oscad) |
-| **Sumanto Kar** · 320 commits | **Rahul Paknikar** · 265 commits | **Fahim Khan** · 244 commits |
+<p align="center">
+  <a href="https://github.com/Eyantra698Sumanto">
+    <img src="https://github.com/Eyantra698Sumanto.png" width="120" height="120" style="border-radius:10%;" alt="Sumanto Kar"/><br/>
+    <b>🥇 Sumanto Kar</b>
+  </a><br/>
+  <sub>Lead Maintainer · 320 commits</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rahulp13" style="display:inline-block; margin: 0 20px;">
+    <img src="https://github.com/rahulp13.png" width="80" height="80" style="border-radius:10%;" alt="Rahul Paknikar"/><br/>
+    <b>🥈 Rahul Paknikar</b><br/>
+    <sub>265 commits</sub>
+  </a>
+  <a href="https://github.com/fahim-oscad" style="display:inline-block; margin: 0 20px;">
+    <img src="https://github.com/fahim-oscad.png" width="80" height="80" style="border-radius:10%;" alt="Fahim Khan"/><br/>
+    <b>🥉 Fahim Khan</b><br/>
+    <sub>244 commits</sub>
+  </a>
+</p>
 
 <p align="center">
   <a href="https://github.com/fossee/esim/graphs/contributors">
