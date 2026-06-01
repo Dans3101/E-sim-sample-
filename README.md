@@ -38,7 +38,7 @@
 
 ---
 
-## About
+## 📖 About
 
 **eSim** is a free and open-source EDA (Electronic Design Automation) tool for circuit design, simulation, analysis, and PCB design. It is an integrated tool built using open-source software such as **KiCad**, **Ngspice**, **GHDL**, and **Makerchip**, providing a seamless workflow from schematic capture to simulation results.
 
@@ -48,7 +48,7 @@ eSim is designed for electronics engineers, students, educators, and hobbyists w
 
 ---
 
-## Features
+## ✨ Features
 
 | Category | Feature | Description |
 |:---------|:--------|:------------|
@@ -68,7 +68,7 @@ eSim is designed for electronics engineers, students, educators, and hobbyists w
 
 ---
 
-## Architecture
+## 🏗️ Architecture
 
 ### High-Level System Architecture
 
@@ -143,7 +143,7 @@ graph TB
 
 ---
 
-## Project Structure
+## 📂 Project Structure
 
 ### Root Directory
 
@@ -354,7 +354,7 @@ esim
 # Or double-click the eSim desktop icon
 ```
 
-### Windows
+### 🪟 Windows
 
 1. Download the eSim installer from [esim.fossee.in/downloads](https://esim.fossee.in/downloads)
 2. Disable antivirus temporarily (if required)
@@ -450,7 +450,7 @@ eSim ships with **42 ready-to-simulate example projects** in the `Examples/` dir
 
 ---
 
-## Contributing
+## 🤝 Contributing
 
 We welcome contributions from the community! Whether it's bug fixes, new features, documentation improvements, or example circuits — every contribution matters.
 
@@ -499,7 +499,7 @@ For detailed contribution guidelines, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
-## Contributors
+## 👥 Contributors
 
 A huge thank you to all **149+ amazing people** who have contributed to eSim! 🎉
 
