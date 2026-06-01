@@ -552,26 +552,7 @@ A huge thank you to all **149+ amazing people** who have contributed to eSim! �
 
 ---
 
-## 🔒 Security
 
-For information on reporting security vulnerabilities, please see [SECURITY.md](SECURITY.md).
-
----
-
-## 📄 License
-
-eSim is released under the **GNU General Public License v3.0** — see the [LICENSE](LICENSE) file for details.
-
-```
-Copyright (C) FOSSEE, IIT Bombay
-
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation, either version 3 of the License, or
-(at your option) any later version.
-```
-
----
 
 <p align="center">
   <strong>Built with ❤️ by the <a href="https://www.fossee.in/">FOSSEE Team</a> at <a href="https://www.iitb.ac.in/">IIT Bombay</a></strong>
