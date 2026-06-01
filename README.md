@@ -533,15 +533,13 @@ A huge thank you to all **149+ amazing people** who have contributed to eSim! �
 
 <table align="center" style="border:none;">
   <tr>
-    <td align="center" colspan="2" style="border:none;">
+    <td align="center" width="250" style="border:none;">
       <a href="https://github.com/Eyantra698Sumanto" style="text-decoration:none;">
         <img src="https://github.com/Eyantra698Sumanto.png" width="120" height="120" style="border-radius:10%;" alt="Sumanto Kar"/><br/>
         <b>🥇 Sumanto Kar</b>
       </a><br/>
       <sub>Lead Maintainer · 320 commits</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="250" style="border:none;">
       <a href="https://github.com/rahulp13" style="text-decoration:none;">
         <img src="https://github.com/rahulp13.png" width="80" height="80" style="border-radius:10%;" alt="Rahul Paknikar"/><br/>

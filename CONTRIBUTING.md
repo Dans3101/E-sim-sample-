@@ -46,7 +46,7 @@ A huge thank you to all **149+ amazing people** who have built eSim since 2015! 
 
 <table align="center" style="border:none;">
   <tr>
-    <td align="center" colspan="2" style="border:none;">
+    <td align="center" width="250" style="border:none;">
       <a href="https://github.com/Eyantra698Sumanto" style="text-decoration:none;">
         <img src="https://github.com/Eyantra698Sumanto.png" width="120" height="120" style="border-radius:10%;" alt="Sumanto Kar"/><br/>
         <b>🥇 Sumanto Kar</b>
@@ -54,8 +54,6 @@ A huge thank you to all **149+ amazing people** who have built eSim since 2015! 
       <sub>Lead Maintainer · 320 commits</sub><br/>
       <a href="https://github.com/Eyantra698Sumanto"><img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github" alt="GitHub"/></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="250" style="border:none;">
       <a href="https://github.com/rahulp13" style="text-decoration:none;">
         <img src="https://github.com/rahulp13.png" width="80" height="80" style="border-radius:10%;" alt="Rahul Paknikar"/><br/>
@@ -75,108 +73,15 @@ A huge thank you to all **149+ amazing people** who have built eSim since 2015! 
   </tr>
 </table>
 
-### 🥈 Major Contributors (20+ commits)
+### All Contributors Mosaic
 
-| # | Contributor | Commits | GitHub |
-|:-:|:------------|:-------:|:------:|
-| 1 | **Saurabh Bansode** | 49 | [![GitHub](https://img.shields.io/badge/-saurabhb17-181717?style=flat-square&logo=github)](https://github.com/saurabhb17) |
-| 2 | **Athul George** | 37 | [![GitHub](https://img.shields.io/badge/-athulappadan-181717?style=flat-square&logo=github)](https://github.com/athulappadan) |
-| 3 | **Nil Shah** | 36 | [![GitHub](https://img.shields.io/badge/-nilshah98-181717?style=flat-square&logo=github)](https://github.com/nilshah98) |
-| 4 | **Shanthi Priya** | 36 | [![GitHub](https://img.shields.io/badge/-Shanthipriya20-181717?style=flat-square&logo=github)](https://github.com/Shanthipriya20) |
-| 5 | **Anjali Jaiswal** | 35 | [![GitHub](https://img.shields.io/badge/-anjalijaiswal08-181717?style=flat-square&logo=github)](https://github.com/anjalijaiswal08) |
-| 6 | **Pranav P** | 34 | [![GitHub](https://img.shields.io/badge/-pranavsdreams-181717?style=flat-square&logo=github)](https://github.com/pranavsdreams) |
-| 7 | **Annesha Dey** | 33 | [![GitHub](https://img.shields.io/badge/-AD20047-181717?style=flat-square&logo=github)](https://github.com/AD20047) |
-| 8 | **Sunil Shetye** | 33 | [![GitHub](https://img.shields.io/badge/-sunilshetye-181717?style=flat-square&logo=github)](https://github.com/sunilshetye) |
-| 9 | **Hariom Thakur** | 28 | [![GitHub](https://img.shields.io/badge/-hariomthakur-181717?style=flat-square&logo=github)](https://github.com/hariomthakur) |
-| 10 | **Aditya Minocha** | 23 | [![GitHub](https://img.shields.io/badge/-adityaminocha-181717?style=flat-square&logo=github)](https://github.com/adityaminocha) |
-| 11 | **R. Krishnan** | 23 | [![GitHub](https://img.shields.io/badge/-rkrish00568-181717?style=flat-square&logo=github)](https://github.com/rkrish00568) |
-| 12 | **Ganderla Chaithanya** | 22 | [![GitHub](https://img.shields.io/badge/-GanderlaChaithanya-181717?style=flat-square&logo=github)](https://github.com/GanderlaChaithanya) |
-| 13 | **Anwesha** | 21 | [![GitHub](https://img.shields.io/badge/-Anwesha06-181717?style=flat-square&logo=github)](https://github.com/Anwesha06) |
+<p align="center">
+  <a href="https://github.com/fossee/esim/graphs/contributors">
+    <img src="https://contrib.rocks/image?repo=fossee/esim&max=200&columns=20" alt="All Contributors"/>
+  </a>
+</p>
 
-### 🥉 Active Contributors (10–19 commits)
-
-<table>
-  <tr>
-    <td align="center" width="110">
-      <a href="https://github.com/AnkushECE"><img src="https://github.com/AnkushECE.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Ankush</b></sub></a><br/><sub>19</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/Anupkumarpandey1"><img src="https://github.com/Anupkumarpandey1.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Anup K. Pandey</b></sub></a><br/><sub>19</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/G-Jaswanth07"><img src="https://github.com/G-Jaswanth07.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>G Jaswanth</b></sub></a><br/><sub>19</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/E-KAMALESH"><img src="https://github.com/E-KAMALESH.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>E Kamalesh</b></sub></a><br/><sub>18</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/saicharan0112"><img src="https://github.com/saicharan0112.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Sai Charan</b></sub></a><br/><sub>18</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/ajayboddu-2006"><img src="https://github.com/ajayboddu-2006.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Ajay Boddu</b></sub></a><br/><sub>15</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="110">
-      <a href="https://github.com/PSR0001"><img src="https://github.com/PSR0001.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>PSR</b></sub></a><br/><sub>15</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/komalsheth236"><img src="https://github.com/komalsheth236.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Komal Sheth</b></sub></a><br/><sub>15</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/Dilip-Boidya"><img src="https://github.com/Dilip-Boidya.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Dilip Boidya</b></sub></a><br/><sub>15</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/nishit0072e"><img src="https://github.com/nishit0072e.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Nishit Bayen</b></sub></a><br/><sub>14</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/Suchinton"><img src="https://github.com/Suchinton.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Suchinton</b></sub></a><br/><sub>13</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/KARTHICKNAVEEN"><img src="https://github.com/KARTHICKNAVEEN.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Karthick N.</b></sub></a><br/><sub>13</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="110">
-      <a href="https://github.com/sabarishmohanjs"><img src="https://github.com/sabarishmohanjs.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Sabarish M.</b></sub></a><br/><sub>12</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/CodeByHarshal"><img src="https://github.com/CodeByHarshal.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Harshal</b></sub></a><br/><sub>11</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/D-Tharun"><img src="https://github.com/D-Tharun.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>D Tharun</b></sub></a><br/><sub>11</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/JovinPJohn"><img src="https://github.com/JovinPJohn.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Jovin P John</b></sub></a><br/><sub>11</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/Madhavkrishnan14"><img src="https://github.com/Madhavkrishnan14.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Madhav K.</b></sub></a><br/><sub>11</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/Ragul-2005"><img src="https://github.com/Ragul-2005.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Ragul</b></sub></a><br/><sub>11</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="110">
-      <a href="https://github.com/Jawwaad-analyst"><img src="https://github.com/Jawwaad-analyst.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Jawwaad</b></sub></a><br/><sub>10</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/NirmithaN24"><img src="https://github.com/NirmithaN24.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Nirmitha N</b></sub></a><br/><sub>10</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/Pavan-1611"><img src="https://github.com/Pavan-1611.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Pavan</b></sub></a><br/><sub>10</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/Senbagaseelan18"><img src="https://github.com/Senbagaseelan18.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Senbagaseelan</b></sub></a><br/><sub>10</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/Tanisha1511"><img src="https://github.com/Tanisha1511.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Tanisha</b></sub></a><br/><sub>10</sub>
-    </td>
-    <td align="center" width="110">
-      <a href="https://github.com/velugotiashokkumar"><img src="https://github.com/velugotiashokkumar.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Ashok Kumar</b></sub></a><br/><sub>10</sub>
-    </td>
-  </tr>
-</table>
+<p align="center"><em>Auto-generated via <a href="https://contrib.rocks">contrib.rocks</a> — <a href="https://github.com/fossee/esim/graphs/contributors">View full list on GitHub →</a></em></p>
 
 ### 🌟 Community Contributors
 
@@ -267,15 +172,108 @@ A huge thank you to all **149+ amazing people** who have built eSim since 2015! 
 
 </details>
 
-### All Contributors Mosaic
+### 🥉 Active Contributors (10–19 commits)
 
-<p align="center">
-  <a href="https://github.com/fossee/esim/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=fossee/esim&max=200&columns=20" alt="All Contributors"/>
-  </a>
-</p>
+<table>
+  <tr>
+    <td align="center" width="110">
+      <a href="https://github.com/AnkushECE"><img src="https://github.com/AnkushECE.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Ankush</b></sub></a><br/><sub>19</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/Anupkumarpandey1"><img src="https://github.com/Anupkumarpandey1.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Anup K. Pandey</b></sub></a><br/><sub>19</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/G-Jaswanth07"><img src="https://github.com/G-Jaswanth07.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>G Jaswanth</b></sub></a><br/><sub>19</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/E-KAMALESH"><img src="https://github.com/E-KAMALESH.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>E Kamalesh</b></sub></a><br/><sub>18</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/saicharan0112"><img src="https://github.com/saicharan0112.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Sai Charan</b></sub></a><br/><sub>18</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/ajayboddu-2006"><img src="https://github.com/ajayboddu-2006.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Ajay Boddu</b></sub></a><br/><sub>15</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="110">
+      <a href="https://github.com/PSR0001"><img src="https://github.com/PSR0001.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>PSR</b></sub></a><br/><sub>15</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/komalsheth236"><img src="https://github.com/komalsheth236.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Komal Sheth</b></sub></a><br/><sub>15</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/Dilip-Boidya"><img src="https://github.com/Dilip-Boidya.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Dilip Boidya</b></sub></a><br/><sub>15</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/nishit0072e"><img src="https://github.com/nishit0072e.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Nishit Bayen</b></sub></a><br/><sub>14</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/Suchinton"><img src="https://github.com/Suchinton.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Suchinton</b></sub></a><br/><sub>13</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/KARTHICKNAVEEN"><img src="https://github.com/KARTHICKNAVEEN.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Karthick N.</b></sub></a><br/><sub>13</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="110">
+      <a href="https://github.com/sabarishmohanjs"><img src="https://github.com/sabarishmohanjs.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Sabarish M.</b></sub></a><br/><sub>12</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/CodeByHarshal"><img src="https://github.com/CodeByHarshal.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Harshal</b></sub></a><br/><sub>11</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/D-Tharun"><img src="https://github.com/D-Tharun.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>D Tharun</b></sub></a><br/><sub>11</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/JovinPJohn"><img src="https://github.com/JovinPJohn.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Jovin P John</b></sub></a><br/><sub>11</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/Madhavkrishnan14"><img src="https://github.com/Madhavkrishnan14.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Madhav K.</b></sub></a><br/><sub>11</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/Ragul-2005"><img src="https://github.com/Ragul-2005.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Ragul</b></sub></a><br/><sub>11</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="110">
+      <a href="https://github.com/Jawwaad-analyst"><img src="https://github.com/Jawwaad-analyst.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Jawwaad</b></sub></a><br/><sub>10</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/NirmithaN24"><img src="https://github.com/NirmithaN24.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Nirmitha N</b></sub></a><br/><sub>10</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/Pavan-1611"><img src="https://github.com/Pavan-1611.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Pavan</b></sub></a><br/><sub>10</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/Senbagaseelan18"><img src="https://github.com/Senbagaseelan18.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Senbagaseelan</b></sub></a><br/><sub>10</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/Tanisha1511"><img src="https://github.com/Tanisha1511.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Tanisha</b></sub></a><br/><sub>10</sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/velugotiashokkumar"><img src="https://github.com/velugotiashokkumar.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Ashok Kumar</b></sub></a><br/><sub>10</sub>
+    </td>
+  </tr>
+</table>
 
-<p align="center"><em>Auto-generated via <a href="https://contrib.rocks">contrib.rocks</a> — <a href="https://github.com/fossee/esim/graphs/contributors">View full list on GitHub →</a></em></p>
+### 🥈 Major Contributors (20+ commits)
+
+| # | Contributor | Commits | GitHub |
+|:-:|:------------|:-------:|:------:|
+| 1 | **Saurabh Bansode** | 49 | [![GitHub](https://img.shields.io/badge/-saurabhb17-181717?style=flat-square&logo=github)](https://github.com/saurabhb17) |
+| 2 | **Athul George** | 37 | [![GitHub](https://img.shields.io/badge/-athulappadan-181717?style=flat-square&logo=github)](https://github.com/athulappadan) |
+| 3 | **Nil Shah** | 36 | [![GitHub](https://img.shields.io/badge/-nilshah98-181717?style=flat-square&logo=github)](https://github.com/nilshah98) |
+| 4 | **Shanthi Priya** | 36 | [![GitHub](https://img.shields.io/badge/-Shanthipriya20-181717?style=flat-square&logo=github)](https://github.com/Shanthipriya20) |
+| 5 | **Anjali Jaiswal** | 35 | [![GitHub](https://img.shields.io/badge/-anjalijaiswal08-181717?style=flat-square&logo=github)](https://github.com/anjalijaiswal08) |
+| 6 | **Pranav P** | 34 | [![GitHub](https://img.shields.io/badge/-pranavsdreams-181717?style=flat-square&logo=github)](https://github.com/pranavsdreams) |
+| 7 | **Annesha Dey** | 33 | [![GitHub](https://img.shields.io/badge/-AD20047-181717?style=flat-square&logo=github)](https://github.com/AD20047) |
+| 8 | **Sunil Shetye** | 33 | [![GitHub](https://img.shields.io/badge/-sunilshetye-181717?style=flat-square&logo=github)](https://github.com/sunilshetye) |
+| 9 | **Hariom Thakur** | 28 | [![GitHub](https://img.shields.io/badge/-hariomthakur-181717?style=flat-square&logo=github)](https://github.com/hariomthakur) |
+| 10 | **Aditya Minocha** | 23 | [![GitHub](https://img.shields.io/badge/-adityaminocha-181717?style=flat-square&logo=github)](https://github.com/adityaminocha) |
+| 11 | **R. Krishnan** | 23 | [![GitHub](https://img.shields.io/badge/-rkrish00568-181717?style=flat-square&logo=github)](https://github.com/rkrish00568) |
+| 12 | **Ganderla Chaithanya** | 22 | [![GitHub](https://img.shields.io/badge/-GanderlaChaithanya-181717?style=flat-square&logo=github)](https://github.com/GanderlaChaithanya) |
+| 13 | **Anwesha** | 21 | [![GitHub](https://img.shields.io/badge/-Anwesha06-181717?style=flat-square&logo=github)](https://github.com/Anwesha06) |
 
 ---
 
