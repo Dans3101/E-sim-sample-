@@ -192,10 +192,13 @@ A huge thank you to all **149+ amazing people** who have built eSim since 2015! 
       <a href="https://github.com/saicharan0112"><img src="https://github.com/saicharan0112.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Sai Charan</b></sub></a><br/><sub>18</sub>
     </td>
     <td align="center" width="110">
-      <a href="https://github.com/ajayboddu-2006"><img src="https://github.com/ajayboddu-2006.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Ajay Boddu</b></sub></a><br/><sub>15</sub>
+      <a href="https://github.com/Mausam5055"><img src="https://github.com/Mausam5055.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Mausam</b></sub></a><br/><sub>17</sub>
     </td>
   </tr>
   <tr>
+    <td align="center" width="110">
+      <a href="https://github.com/ajayboddu-2006"><img src="https://github.com/ajayboddu-2006.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Ajay Boddu</b></sub></a><br/><sub>15</sub>
+    </td>
     <td align="center" width="110">
       <a href="https://github.com/PSR0001"><img src="https://github.com/PSR0001.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>PSR</b></sub></a><br/><sub>15</sub>
     </td>
@@ -211,11 +214,11 @@ A huge thank you to all **149+ amazing people** who have built eSim since 2015! 
     <td align="center" width="110">
       <a href="https://github.com/Suchinton"><img src="https://github.com/Suchinton.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Suchinton</b></sub></a><br/><sub>13</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="110">
       <a href="https://github.com/KARTHICKNAVEEN"><img src="https://github.com/KARTHICKNAVEEN.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Karthick N.</b></sub></a><br/><sub>13</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="110">
       <a href="https://github.com/sabarishmohanjs"><img src="https://github.com/sabarishmohanjs.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Sabarish M.</b></sub></a><br/><sub>12</sub>
     </td>
@@ -231,11 +234,11 @@ A huge thank you to all **149+ amazing people** who have built eSim since 2015! 
     <td align="center" width="110">
       <a href="https://github.com/Madhavkrishnan14"><img src="https://github.com/Madhavkrishnan14.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Madhav K.</b></sub></a><br/><sub>11</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="110">
       <a href="https://github.com/Ragul-2005"><img src="https://github.com/Ragul-2005.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Ragul</b></sub></a><br/><sub>11</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="110">
       <a href="https://github.com/Jawwaad-analyst"><img src="https://github.com/Jawwaad-analyst.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Jawwaad</b></sub></a><br/><sub>10</sub>
     </td>
@@ -251,6 +254,8 @@ A huge thank you to all **149+ amazing people** who have built eSim since 2015! 
     <td align="center" width="110">
       <a href="https://github.com/Tanisha1511"><img src="https://github.com/Tanisha1511.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Tanisha</b></sub></a><br/><sub>10</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="110">
       <a href="https://github.com/velugotiashokkumar"><img src="https://github.com/velugotiashokkumar.png" width="50" height="50" style="border-radius:50%;"/><br/><sub><b>Ashok Kumar</b></sub></a><br/><sub>10</sub>
     </td>
