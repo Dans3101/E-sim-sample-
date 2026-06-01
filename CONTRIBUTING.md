@@ -275,6 +275,24 @@ A huge thank you to all **149+ amazing people** who have built eSim since 2015! 
 | 12 | **Ganderla Chaithanya** | 22 | [![GitHub](https://img.shields.io/badge/-GanderlaChaithanya-181717?style=flat-square&logo=github)](https://github.com/GanderlaChaithanya) |
 | 13 | **Anwesha** | 21 | [![GitHub](https://img.shields.io/badge/-Anwesha06-181717?style=flat-square&logo=github)](https://github.com/Anwesha06) |
 
+### 📈 Repository Growth & Activity
+
+<p align="center">
+  <a href="https://star-history.com/#fossee/esim&Date">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=fossee/esim&type=Date&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=fossee/esim&type=Date" />
+      <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=fossee/esim&type=Date" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/fossee/esim">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=fossee&repo=esim&theme=radical&show_icons=true" alt="eSim Repo Stats" />
+  </a>
+</p>
+
 ---
 
 ## 🚀 Getting Started
