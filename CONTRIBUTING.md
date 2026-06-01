@@ -156,7 +156,7 @@ A huge thank you to all **149+ amazing people** who have built eSim since 2015! 
 | Charaan | 1 | [![GitHub](https://img.shields.io/badge/-Charaan-181717?style=flat-square&logo=github)](https://github.com/Charaan) |
 | GiGi Koneti | 1 | [![GitHub](https://img.shields.io/badge/-GiGiKoneti-181717?style=flat-square&logo=github)](https://github.com/GiGiKoneti) |
 | Kusum Kisori | 1 | [![GitHub](https://img.shields.io/badge/-KusumKisori-181717?style=flat-square&logo=github)](https://github.com/KusumKisori) |
-| Mausam | 1 | [![GitHub](https://img.shields.io/badge/-Mausam5055-181717?style=flat-square&logo=github)](https://github.com/Mausam5055) |
+
 | Mudit Joshi | 1 | [![GitHub](https://img.shields.io/badge/-MuditJoshi-181717?style=flat-square&logo=github)](https://github.com/MuditJoshi) |
 | Naman Patel | 1 | [![GitHub](https://img.shields.io/badge/-NamanPatel-181717?style=flat-square&logo=github)](https://github.com/NamanPatel) |
 | Pavan Mantri | 1 | [![GitHub](https://img.shields.io/badge/-PavanMantri-181717?style=flat-square&logo=github)](https://github.com/PavanMantri) |
