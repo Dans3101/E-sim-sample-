@@ -523,7 +523,7 @@ flowchart LR
 > - Follow [PEP 8](https://www.python.org/dev/peps/pep-0008/) code style
 > - Include a commit body describing what you changed and why
 
-For detailed contribution guidelines, see [CONTRIBUTION.md](CONTRIBUTION.md).
+For detailed contribution guidelines, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
@@ -542,10 +542,7 @@ A huge thank you to all **149+ amazing people** who have contributed to eSim! �
   </a>
 </p>
 
-<p align="center">
-  📋 <strong><a href="CONTRIBUTORS.md">View the full Contributors page →</a></strong><br/>
-  <sub>Complete list with profiles, commit counts, and contribution tiers for all 149+ contributors</sub>
-</p>
+<p align="center"><em>149+ contributors and counting! <a href="https://github.com/fossee/esim/graphs/contributors">View all contributors →</a></em></p>
 
 ---
 
